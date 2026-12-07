@@ -25,7 +25,8 @@ window.QH_TITLES = [
     slug: "deadair", title: "Dead Air", kind: "Sci-Fi Horror", cats: ["after-hours"], year: "2026", dur: "4 min",
     logline: "Four astronauts sneak off base to drive golf balls into a crater. Something down there hits one back.",
     crew: { directed: "Quinn Halleck", produced: "Quinn Halleck", starring: "" },
-    video: "assets/video/deadair.mp4"
+    video: "assets/video/deadair.mp4",
+    download: "assets/video/deadair-1080p.mp4", downloadLabel: "1080p"
   },
   {
     slug: "aztec", title: "Aztec", kind: "Drama", cats: ["other"], year: "2026", dur: "Teaser",
